@@ -76,17 +76,7 @@ curl -i http://localhost:8080/api/productos/999
 # {"status":404,"error":"Not Found","mensaje":"Producto con id 999 no encontrado.","timestamp":"...","path":"/api/productos/999"}
 ```
 
-Body inválido (400):
-
-```bash
-curl -i -X POST http://localhost:8080/api/productos \
-  -H "Content-Type: application/json" \
-  -d '{}'
-# 400 Bad Request
-# {"status":400,"error":"Bad Request","mensaje":"nombre: El nombre es obligatorio; precio: El precio debe ser mayor a cero","timestamp":"...","path":"/api/productos"}
-```
-
-Capturar ambas respuestas como **Evidencia 3**.
+Capturar como **Evidencia 3**.
 
 ---
 
